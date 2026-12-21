@@ -31,13 +31,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AMRAdapterBigoLib",
-            url: "https://github.com/admost/AMR-IOS-ADAPTER-BIGO/releases/download/6.2.0/AMRAdapterBigo.xcframework.zip",
-            checksum: "bded02ab349a21059688fa4ceede698544959ad0914bc88d0445c869e2de8bb2"
+            url: "https://github.com/admost/AMR-IOS-ADAPTER-BIGO/releases/download/6.3.0/AMRAdapterBigo.xcframework.zip",
+            checksum: "e18a0bdb96b21573c708b47adf8f496d28a58241189464b41313181a26d8d897"
         ),
         .binaryTarget(
             name: "BigoADS",
-            url: "https://github.com/admost/AMR-IOS-ADAPTER-BIGO/releases/download/6.2.0/BigoADS.xcframework.zip",
-            checksum: "657fcc2f9c32b59eeedd51461df108a4e8e71adf5cc8ec08335e6ac8b614e275"
+            url: "https://github.com/admost/AMR-IOS-ADAPTER-BIGO/releases/download/6.3.0/BigoADS.xcframework.zip",
+            checksum: "ec84c633381e6702379801fdd16e3fc2eacf3722279f86892f458c8b888e29c9"
         )
     ]
 )

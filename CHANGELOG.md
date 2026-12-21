@@ -3,6 +3,10 @@
 Changelog for AMRAdapterBigo. 
 BigoAds [changelog](https://www.bigossp.com/guide/sdk/ios/version)
 
+## [6.3.0] - 2026-12-21
+### Updated
+- Official release for BigoADS 6.3.0 (Swift Package Manager only; BigoADS 6.3.0 is not on CocoaPods)
+
 ## [6.2.0] - 2026-11-09
 ### Updated
 - Official release for BigoADS 6.2.0
